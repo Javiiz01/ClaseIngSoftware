@@ -1,0 +1,28 @@
+# Sistema operativo 
+Thumbs.dbl
+Desktop.ini
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# Logs
+*.logs
+
+# Variables de entorno
+.env
+.env.*
+
+# Dependencias
+node_modules/
+vendor/
