@@ -1,24 +1,25 @@
-"# simple-stock" 
+# Sistema Control de Inventario PHP
 
-Simple Stock (Inventario Simple) es un sistema web desarrollado con PHP, MySQL y Bootstrap, que cubre una serie de 
-requerimientos básicos para llevar el control del inventario de una empresa o negocio. Esta es  una solución sencilla 
-para que los propietarios de pequeñas empresas gestionen sus existencias de manera sistemática, y de esa manera poder 
-reemplazar el uso de hojas de calculo para gestionar  su inventario.
+## Descripción
+Sistema web desarrollado en PHP para la gestión de inventario. Permite administrar categorías, productos, usuarios y controlar entradas y salidas de stock.
 
-Instalación en windows (servidor local)
+## Tecnologías utilizadas
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- AJAX
+- XAMPP
 
-1- Descargar los archivos fuentes del sistema
+## Instalación
 
-2- Copiar y descomprimir el archivo en la carpeta c:\xampp\htdocs, al final tendras una carpeta llamada “simple_stock”, a la cual podrás acceder desde el navegador como: http://localhost/simple_stock/
+1. Copiar el proyecto a:
 
-3- Crear una base de datos usando PHPMyAdmin accediendo a la url siguiente: http://localhost/phpmyadmin/
+C:\xampp\htdocs\sistema-control-inventario
 
-4- Importar las tablas de la base de datos para ello vamos a buscar el archivo "simple_stock.sql" en el directorio root de nuestro sistema, una vez localizado procedemos a hacer la importación de los datos desde PHPMyAdmin
+2. Iniciar Apache y MySQL desde XAMPP.
 
-5- Configurar los datos de conexión a la base de datos editando el archivo de configuración que se encuentra en la siguiente ruta: simple_stock/config/db.php
+3. Importar la base de datos:
 
-6- Vista web: http://localhost/simple_stock/
-
-7- Datos de acceso por defecto: usuario: admin y contraseña: admin
-
-Para más información visita: http://obedalvarado.pw/blog/sistema-inventario-simple-php/
+BD/simple_stock.sql
